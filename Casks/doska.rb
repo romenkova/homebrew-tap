@@ -1,6 +1,6 @@
 cask "doska" do
-  version "0.31.1"
-  sha256 "7a1809e6a878d56775b89e502256f6739bf2b102dc2f02a47298066abf0b848b"
+  version "0.31.2"
+  sha256 "b0f541c806de70908e9703ff4f7a07ce49b88b682f66185d4cc2c123db415048"
 
   url "https://github.com/romenkova/doska/releases/download/v#{version}/Doska_#{version}_universal.dmg"
   name "Doska"
